@@ -1,26 +1,143 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FFFFFF;
+  --foreground: #11100E;
+  --card: #FDFCF9;
+  --card-foreground: #11100E;
+  --popover: #FDFCF9;
+  --popover-foreground: #11100E;
+  --primary: #C9972B;
+  --primary-foreground: #FFFFFF;
+  --secondary: #FAF9F6;
+  --secondary-foreground: #3F3D38;
+  --muted: #FAF9F6;
+  --muted-foreground: #92908A;
+  --accent: #FAF9F6;
+  --accent-foreground: #C9972B;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #E5E1DA;
+  --input: #E5E1DA;
+  --ring: #C9972B;
+  --brand-navy: #050608;
+  --brand-gold: #C9972B;
+  --brand-gold-light: #D9A63A;
+  --brand-gold-dark: #A87518;
+  --radius: 0.75rem;
 }
 
-@theme inline {
+.dark {
+  --background: #050608;
+  --foreground: #FFFFFF;
+  --card: #11100E;
+  --card-foreground: #FFFFFF;
+  --popover: #11100E;
+  --popover-foreground: #FFFFFF;
+  --primary: #C9972B;
+  --primary-foreground: #FFFFFF;
+  --secondary: #3F3D38;
+  --secondary-foreground: #FFFFFF;
+  --muted: #3F3D38;
+  --muted-foreground: #92908A;
+  --accent: #3F3D38;
+  --accent-foreground: #C9972B;
+  --destructive: #7f1d1d;
+  --destructive-foreground: #FFFFFF;
+  --border: #3F3D38;
+  --input: #3F3D38;
+  --ring: #C9972B;
+  --brand-navy: #050608;
+  --brand-gold: #C9972B;
+  --brand-gold-light: #D9A63A;
+  --brand-gold-dark: #A87518;
+}
+
+@theme {
+  --font-sans: var(--font-outfit), var(--font-plus-jakarta), system-ui, sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand-navy: var(--brand-navy);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-gold-light: var(--brand-gold-light);
+  --color-brand-gold-dark: var(--brand-gold-dark);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+  /* Remove native up/down spin buttons on number inputs */
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@keyframes textWordAppear {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes elementCascadeUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@utility container {
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+
+  @media (width >= 64rem /* 1024px */) {
+    padding-inline: 0.5rem;
+    max-width: 68rem;
+  }
+
+  @media (width >= 80rem /* 1280px */) {
+    padding-inline: 3.5rem;
+    max-width: 82rem;
+  }
+  @media (width >= 96rem /* 1536px */) {
+    padding-inline: 6rem;
+    max-width: 98rem;
+  }
 }
