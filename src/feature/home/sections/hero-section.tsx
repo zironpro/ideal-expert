@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 
 import {
@@ -15,8 +16,13 @@ export function HeroSection() {
 		<section className="relative flex min-h-screen w-full items-center pt-20">
 			{/* Background Image Layer */}
 			<div className="absolute inset-0 z-0">
-				{/* The Image */}
-				<div className="absolute inset-0 bg-[url('/images/hero-img.png')] bg-center bg-cover bg-no-repeat" />
+				<Image
+					alt="Hero Background"
+					className="-z-10 object-cover object-center"
+					fill
+					priority
+					src="/images/hero-img.png"
+				/>
 			</div>
 
 			{/* Main Content */}

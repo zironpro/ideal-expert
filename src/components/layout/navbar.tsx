@@ -23,11 +23,10 @@ export function Navbar() {
 
 	const navLinks = [
 		{ name: "Home", href: "/" },
-		{ name: "Services", href: "#services" },
-		{ name: "Global Network", href: "#network" },
-		{ name: "Track & Trace", href: "#track" },
-		{ name: "About Us", href: "#about" },
-		{ name: "Contact", href: "#contact" },
+		{ name: "Services", href: "/service-page" },
+
+		{ name: "About Us", href: "/about-us" },
+		{ name: "Contact", href: "/contact" },
 	];
 
 	return (
@@ -80,7 +79,7 @@ export function Navbar() {
 
 					<Link
 						className="group flex items-center gap-2 rounded-lg bg-brand-gold px-6 py-2.5 font-medium text-primary-foreground shadow-sm transition-colors hover:bg-brand-gold-dark"
-						href="#quote"
+						href="/quote"
 					>
 						Get Instant Quote
 						<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -118,7 +117,7 @@ export function Navbar() {
 						<div className="border-border border-t pt-4">
 							<Link
 								className="group flex w-full items-center justify-center gap-2 rounded-lg bg-brand-gold px-6 py-3 font-medium text-primary-foreground shadow-sm transition-colors hover:bg-brand-gold-dark"
-								href="#quote"
+								href="/quote"
 								onClick={() => setIsOpen(false)}
 							>
 								Get Instant Quote

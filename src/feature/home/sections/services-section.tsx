@@ -21,35 +21,35 @@ const services = [
 		description:
 			"Fast and reliable air transportation for your time-sensitive shipments.",
 		icon: Plane,
-		image: "/images/plane.webp",
+		image: "/images/air-freight.png",
 	},
 	{
 		title: "Land Freight",
 		description:
 			"Efficient truckload and LTL delivery solutions across regions.",
 		icon: Truck,
-		image: "/images/truck.webp",
+		image: "/images/land-freight.png",
 	},
 	{
 		title: "Sea Freight",
 		description:
 			"Cost-effective FCL & LCL ocean shipping with global coverage.",
 		icon: Ship,
-		image: "/images/ship.webp",
+		image: "/images/sea-freight.png",
 	},
 	{
 		title: "Customs Clearance",
 		description:
 			"Smooth and compliant customs processing to keep your business moving.",
 		icon: ShieldCheck,
-		image: "/images/service-banner.webp",
+		image: "/images/custom-clearance.png",
 	},
 	{
 		title: "Documentation Support",
 		description:
 			"Comprehensive assistance with all your shipping and trade paperwork.",
 		icon: FileText,
-		image: "/images/hero-img.png",
+		image: "/images/documentation-support.png",
 	},
 ];
 
