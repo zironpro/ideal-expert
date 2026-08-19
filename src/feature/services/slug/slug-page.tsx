@@ -21,12 +21,12 @@ export default function SlugPage({ slug }: SlugPageProps) {
 	return (
 		<main className="min-h-screen bg-white">
 			{/* Hero Section */}
-			<section className="relative flex min-h-[80vh] w-full items-center pt-20 lg:min-h-screen">
+			<section className="relative flex min-h-[80vh] w-full items-center overflow-hidden pt-20 lg:min-h-screen">
 				{/* Background Image Layer */}
-				<div className="absolute inset-0 z-0">
+				<div className="absolute inset-0 z-0 hidden md:block">
 					<Image
 						alt={`${service.title} Hero Background`}
-						className="-z-10 object-cover object-center opacity-30 md:opacity-100"
+						className="-z-10 object-cover object-center opacity-100"
 						fill
 						priority
 						src={service.slugImage}
@@ -35,69 +35,79 @@ export default function SlugPage({ slug }: SlugPageProps) {
 					<div className="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent md:w-2/3" />
 				</div>
 
+				{/* Main Content */}
 				<div className="container relative z-10 py-12">
-					{/* Hero Content */}
-					<div className="max-w-2xl lg:max-w-3xl">
+					<div className="mx-auto max-w-2xl text-center md:mx-0 md:text-left lg:max-w-3xl">
 						<h3 className="mb-4 font-semibold text-brand-gold text-sm uppercase tracking-widest">
 							OUR SERVICES
 						</h3>
-						<h1 className="mb-6 font-medium text-5xl text-brand-navy leading-tight sm:text-6xl lg:text-7xl">
-							{service.title} <br />
+						<h1 className="mb-6 font-medium text-4xl text-brand-navy leading-tight sm:text-5xl md:text-6xl lg:text-7xl">
+							{service.title} <br className="hidden sm:block" />
 							<span className="text-brand-gold">Solutions</span>
 						</h1>
-						<p className="mb-10 max-w-lg text-gray-600 text-lg leading-relaxed sm:text-xl">
+						<p className="mx-auto mb-10 max-w-lg text-gray-600 text-lg leading-relaxed sm:text-xl md:mx-0">
 							{service.heroDescription}
 						</p>
 
 						{/* Action Buttons */}
-						<div className="mb-8 flex flex-wrap items-center gap-4">
+						<div className="mb-16 flex w-full flex-row items-center justify-center gap-3 sm:justify-center md:justify-start">
 							<Link
-								className="group flex w-fit items-center gap-2 rounded-lg bg-brand-gold px-8 py-3.5 font-medium text-primary-foreground shadow-sm transition-colors hover:bg-brand-gold-dark"
+								className="group flex flex-1 items-center justify-center gap-2 rounded-lg bg-brand-gold px-2 py-3.5 font-medium text-primary-foreground text-sm shadow-sm transition-colors hover:bg-brand-gold-dark sm:w-auto sm:flex-none sm:px-8 sm:text-base"
 								href="#quote"
 							>
 								Get a Quote
-								<ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
+								<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1 sm:h-5 sm:w-5" />
 							</Link>
 							<Link
-								className="group flex w-fit items-center gap-2 rounded-lg border border-border bg-background px-8 py-3.5 font-medium text-foreground shadow-sm transition-colors hover:border-brand-gold hover:text-brand-gold"
+								className="group flex flex-1 items-center justify-center gap-2 rounded-lg border border-border bg-background px-2 py-3.5 font-medium text-foreground text-sm shadow-sm transition-colors hover:bg-secondary sm:w-auto sm:flex-none sm:px-8 sm:text-base"
 								href="#contact"
 							>
 								Talk to an Expert
-								<Headset className="h-5 w-5 text-brand-gold transition-transform group-hover:scale-110" />
+								<Headset className="h-4 w-4 text-brand-gold transition-transform group-hover:scale-110 sm:h-5 sm:w-5" />
 							</Link>
 						</div>
 					</div>
-				</div>
-			</section>
 
-			{/* Stats Bar */}
-			<section className="relative z-30 border-gray-100 border-y bg-white">
-				<div className="container">
-					<div className="grid grid-cols-1 divide-y divide-gray-100 md:grid-cols-2 md:divide-x md:divide-y-0 lg:grid-cols-4">
+					{/* Stats / Features */}
+					<div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4 sm:gap-6">
 						{service.stats.map((stat, index) => (
 							<div
-								className="flex items-center gap-4 px-6 py-8 lg:px-8"
+								className="flex flex-col items-center gap-2 text-center sm:flex-row sm:items-start sm:gap-3 sm:text-left"
 								key={index}
 							>
-								<div className="flex h-12 w-12 shrink-0 items-center justify-center text-brand-gold">
-									<stat.icon className="h-10 w-10" strokeWidth={1.2} />
+								<div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-gold/10">
+									<stat.icon className="h-5 w-5 text-brand-gold" strokeWidth={1.5} />
 								</div>
-								<div className="flex flex-col">
-									<h4 className="font-bold text-[15px] text-brand-navy sm:text-base">
+								<div>
+									<h4 className="font-bold text-brand-navy text-sm sm:text-base">
 										{stat.title}
 									</h4>
-									<p className="text-gray-500 text-xs sm:text-sm">
+									<p className="font-medium text-gray-600 text-xs sm:text-sm">
 										{stat.description}
 									</p>
 								</div>
 							</div>
 						))}
 					</div>
+
+					{/* Mobile Image */}
+					<div className="relative mt-12 block w-[100vw] left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] md:hidden">
+						<div className="relative w-full overflow-hidden">
+							<Image
+								alt={service.title}
+								className="h-auto w-full object-cover"
+								height={600}
+								priority
+								src={service.slugImageMobile || service.slugImage}
+								width={800}
+							/>
+						</div>
+					</div>
 				</div>
 			</section>
 
 			{/* Details Section */}
-			<section className="bg-[#FAF9F6] py-16 md:py-24">
+			<section className="bg-[#FAF9F6] py-10 sm:py-16">
 				<div className="container">
 					<div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-16">
 						{/* Left Column (Text & Checkmarks) */}

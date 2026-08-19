@@ -8,7 +8,7 @@ import { servicesData } from "../data/services";
 
 export function LogisticsServices() {
 	return (
-		<section className="bg-[#FAF9F6] py-16 md:py-24">
+		<section className="bg-[#FAF9F6] py-10 sm:py-16">
 			<div className="container">
 				{/* Section Header */}
 				<div className="mx-auto mb-16 max-w-3xl text-center">

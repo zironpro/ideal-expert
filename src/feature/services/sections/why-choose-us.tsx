@@ -31,7 +31,7 @@ const features = [
 
 export function WhyChooseUs() {
 	return (
-		<section className="bg-white py-16 md:py-24">
+		<section className="bg-white py-10 sm:py-16">
 			<div className="container">
 				{/* Section Header */}
 				<div className="mx-auto mb-16 max-w-3xl text-center">

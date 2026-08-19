@@ -31,6 +31,7 @@ export interface ServiceData {
 
 	// Slug Page Specific Fields
 	slugImage: string;
+	slugImageMobile?: string;
 	heroDescription: string;
 	stats: {
 		icon: LucideIcon;
@@ -58,6 +59,7 @@ export const servicesData: ServiceData[] = [
 		image: "/images/air-freight.png",
 		link: "/service-page/air-freight",
 		slugImage: "/images/air-freight-slug.png",
+		slugImageMobile: "/images/air-freight-mobile.png",
 		heroDescription: "Fast, secure, and reliable air freight solutions to connect your business to the world. We deliver speed when it matters most.",
 		stats: [
 			{ icon: Globe, title: "Global Coverage", description: "200+ Destinations" },
@@ -112,6 +114,7 @@ export const servicesData: ServiceData[] = [
 		image: "/images/land-freight.png",
 		link: "/service-page/land-freight",
 		slugImage: "/images/land-freight-slug.png",
+		slugImageMobile: "/images/land-freight-mobile.png",
 		heroDescription: "Seamless and efficient road transportation network providing reliable delivery across the entire region, day and night.",
 		stats: [
 			{ icon: Truck, title: "Modern Fleet", description: "500+ Vehicles" },
@@ -166,6 +169,7 @@ export const servicesData: ServiceData[] = [
 		image: "/images/sea-freight.png",
 		link: "/service-page/sea-freight",
 		slugImage: "/images/sea-freight-slug.png",
+		slugImageMobile: "/images/sea-freight-mobile.png",
 		heroDescription: "Economical and reliable ocean shipping solutions designed for large-volume global trade. We navigate the complexities so you don't have to.",
 		stats: [
 			{ icon: Ship, title: "Major Ports", description: "Global Network" },
@@ -220,6 +224,7 @@ export const servicesData: ServiceData[] = [
 		image: "/images/custom-clearance.png",
 		link: "/service-page/customs-clearance",
 		slugImage: "/images/customs-clearance-slug.png",
+		slugImageMobile: "/images/customs-clearance-mobile.png",
 		heroDescription: "Navigate complex regulatory requirements effortlessly with our expert customs brokerage services, ensuring your shipments are never delayed.",
 		stats: [
 			{ icon: BadgeCheck, title: "Fully Licensed", description: "Certified Brokers" },
@@ -274,6 +279,7 @@ export const servicesData: ServiceData[] = [
 		image: "/images/documentation-support.png",
 		link: "/service-page/documentation-support",
 		slugImage: "/images/documentation-support-slug.png",
+		slugImageMobile: "/images/document-support-mobile.png",
 		heroDescription: "Eliminate the administrative burden of international trade. We handle the paperwork so you can focus on growing your core business.",
 		stats: [
 			{ icon: FileText, title: "Error-Free", description: "100% Accuracy" },

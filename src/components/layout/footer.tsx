@@ -7,33 +7,30 @@ import { ChevronRight, Mail, MapPin, Phone } from "lucide-react";
 
 const footerLinks = {
 	services: [
-		"Freight Forwarding",
-		"Transportation",
-		"Warehousing & Distribution",
-		"Customs Clearance",
-		"Supply Chain Solutions",
-		"Project Cargo",
-		"Air Freight",
-		"Sea Freight",
-		"Road Freight",
+		{ name: "Air Freight", href: "/service-page/air-freight" },
+		{ name: "Land Freight", href: "/service-page/land-freight" },
+		{ name: "Sea Freight", href: "/service-page/sea-freight" },
+		{ name: "Customs Clearance", href: "/service-page/customs-clearance" },
+		{ name: "Documentation Support", href: "/service-page/documentation-support" },
 	],
 	solutions: [
-		"By Industry",
-		"By Cargo Type",
-		"Door-to-Door Delivery",
-		"End-to-End Logistics",
-		"Integrated Solutions",
-		"Consulting Services",
+		{ name: "Door-to-Door Delivery", href: "/service-page" },
+		{ name: "End-to-End Logistics", href: "/service-page" },
+		{ name: "Integrated Solutions", href: "/service-page" },
+		{ name: "Consulting Services", href: "/contact" },
 	],
 	company: [
-		"About Us",
-		"Our Network",
-		"Careers",
-		"News & Insights",
-		"Sustainability",
-		"Quality & Compliance",
+		{ name: "About Us", href: "/about-us" },
+		{ name: "Our Network", href: "/about-us" },
+		{ name: "Careers", href: "/contact" },
+		{ name: "Contact Us", href: "/contact" },
+		{ name: "Get a Quote", href: "/quote" },
 	],
-	social: ["Linkedin", "Instagram", "Facebook"],
+	social: [
+		{ name: "LinkedIn", href: "#" },
+		{ name: "Instagram", href: "#" },
+		{ name: "Facebook", href: "#" },
+	],
 };
 
 export function Footer() {
@@ -91,10 +88,10 @@ export function Footer() {
 									<li key={i}>
 										<Link
 											className="group flex items-center text-secondary-foreground text-sm transition-colors hover:text-brand-gold sm:text-base"
-											href="#"
+											href={link.href}
 										>
 											<ChevronRight className="mr-1 h-3 w-3 text-brand-gold transition-transform group-hover:translate-x-1" />
-											{link}
+											{link.name}
 										</Link>
 									</li>
 								))}
@@ -111,10 +108,10 @@ export function Footer() {
 									<li key={i}>
 										<Link
 											className="group flex items-center text-secondary-foreground text-sm transition-colors hover:text-brand-gold sm:text-base"
-											href="#"
+											href={link.href}
 										>
 											<ChevronRight className="mr-1 h-3 w-3 text-brand-gold transition-transform group-hover:translate-x-1" />
-											{link}
+											{link.name}
 										</Link>
 									</li>
 								))}
@@ -131,10 +128,10 @@ export function Footer() {
 									<li key={i}>
 										<Link
 											className="group flex items-center text-secondary-foreground text-sm transition-colors hover:text-brand-gold sm:text-base"
-											href="#"
+											href={link.href}
 										>
 											<ChevronRight className="mr-1 h-3 w-3 text-brand-gold transition-transform group-hover:translate-x-1" />
-											{link}
+											{link.name}
 										</Link>
 									</li>
 								))}
@@ -151,10 +148,10 @@ export function Footer() {
 									<li key={i}>
 										<Link
 											className="group flex items-center text-secondary-foreground text-sm transition-colors hover:text-brand-gold sm:text-base"
-											href="#"
+											href={link.href}
 										>
 											<ChevronRight className="mr-1 h-3 w-3 text-brand-gold transition-transform group-hover:translate-x-1" />
-											{link}
+											{link.name}
 										</Link>
 									</li>
 								))}

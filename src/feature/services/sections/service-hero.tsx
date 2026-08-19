@@ -7,12 +7,12 @@ import { ArrowRight, Clock, Globe, Headset, ShieldCheck } from "lucide-react";
 
 export function ServiceHero() {
 	return (
-		<section className="relative flex min-h-[80vh] w-full items-center pt-20 lg:min-h-screen">
+		<section className="relative flex min-h-[80vh] w-full items-center overflow-hidden pt-20 lg:min-h-screen">
 			{/* Background Image Layer */}
-			<div className="absolute inset-0 z-0">
+			<div className="absolute inset-0 z-0 hidden md:block">
 				<Image
 					alt="Service Hero Background"
-					className="-z-10 object-cover object-center opacity-30 md:opacity-100"
+					className="-z-10 object-cover object-center opacity-100"
 					fill
 					priority
 					src="/images/service-hero-img.png"
@@ -23,46 +23,46 @@ export function ServiceHero() {
 
 			{/* Main Content */}
 			<div className="container relative z-10 py-12">
-				<div className="max-w-2xl lg:max-w-3xl">
+				<div className="mx-auto max-w-2xl text-center md:mx-0 md:text-left lg:max-w-3xl">
 					{/* Eyebrow */}
 					<h3 className="mb-4 font-semibold text-brand-gold text-sm uppercase tracking-widest">
 						OUR SERVICES
 					</h3>
 
 					<h1 className="mb-6 font-medium text-4xl text-brand-navy leading-tight sm:text-5xl lg:text-6xl">
-						Comprehensive Logistics <br />
-						<span className="text-brand-gold">Solutions</span> for Your Business
+						Reliable Logistics <br />
+						For <span className="text-brand-gold">Businesses</span>
 					</h1>
 
 					{/* Subtitle */}
-					<p className="mb-10 max-w-lg text-gray-600 text-lg leading-relaxed sm:text-xl">
+					<p className="mx-auto mb-10 max-w-lg text-gray-600 text-lg leading-relaxed sm:text-xl md:mx-0">
 						From freight forwarding to final delivery, we provide end-to-end
 						logistics services designed to move your business forward.
 					</p>
 
 					{/* Action Buttons */}
-					<div className="mb-16 flex flex-wrap items-center gap-4">
+					<div className="mb-16 flex w-full flex-row items-center justify-center gap-3 sm:justify-center md:justify-start">
 						<Link
-							className="group flex items-center gap-2 rounded-lg bg-brand-gold px-8 py-3.5 font-medium text-primary-foreground shadow-sm transition-colors hover:bg-brand-gold-dark"
+							className="group flex flex-1 items-center justify-center gap-2 rounded-lg bg-brand-gold px-2 py-3.5 font-medium text-primary-foreground text-sm shadow-sm transition-colors hover:bg-brand-gold-dark sm:w-auto sm:flex-none sm:px-8 sm:text-base"
 							href="/quote"
 						>
 							Get a Quote
-							<ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
+							<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1 sm:h-5 sm:w-5" />
 						</Link>
 
 						<Link
-							className="group flex items-center gap-2 rounded-lg border border-border bg-background px-8 py-3.5 font-medium text-foreground shadow-sm transition-colors hover:border-brand-gold hover:text-brand-gold"
+							className="group flex flex-1 items-center justify-center gap-2 rounded-lg border border-border bg-background px-2 py-3.5 font-medium text-foreground text-sm shadow-sm transition-colors hover:bg-secondary sm:w-auto sm:flex-none sm:px-8 sm:text-base"
 							href="/contact"
 						>
 							Talk to an Expert
-							<Headset className="h-5 w-5 text-brand-gold transition-transform group-hover:scale-110" />
+							<Headset className="h-4 w-4 text-brand-gold transition-transform group-hover:scale-110 sm:h-5 sm:w-5" />
 						</Link>
 					</div>
 
 					{/* Stats / Features */}
 					<div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4 sm:gap-6">
 						{/* Stat 1 */}
-						<div className="flex items-start gap-3">
+						<div className="flex flex-col items-center gap-2 text-center sm:flex-row sm:items-start sm:gap-3 sm:text-left">
 							<div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-gold/10">
 								<Globe className="h-5 w-5 text-brand-gold" />
 							</div>
@@ -71,32 +71,28 @@ export function ServiceHero() {
 									120+
 								</h4>
 								<p className="font-medium text-secondary-foreground text-xs sm:text-sm">
-									Countries
-									<br />
-									Covered
+									Countries Covered
 								</p>
 							</div>
 						</div>
 
 						{/* Stat 2 */}
-						<div className="flex items-start gap-3">
+						<div className="flex flex-col items-center gap-2 text-center sm:flex-row sm:items-start sm:gap-3 sm:text-left">
 							<div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-gold/10">
 								<Clock className="h-5 w-5 text-brand-gold" />
 							</div>
 							<div>
 								<h4 className="font-bold text-foreground text-sm sm:text-base">
-									On-Time
+									99.9%
 								</h4>
 								<p className="font-medium text-secondary-foreground text-xs sm:text-sm">
-									Delivery
-									<br />
-									99.9%
+									On-Time Delivery
 								</p>
 							</div>
 						</div>
 
 						{/* Stat 3 */}
-						<div className="flex items-start gap-3">
+						<div className="flex flex-col items-center gap-2 text-center sm:flex-row sm:items-start sm:gap-3 sm:text-left">
 							<div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-gold/10">
 								<Headset className="h-5 w-5 text-brand-gold" />
 							</div>
@@ -105,28 +101,38 @@ export function ServiceHero() {
 									24/7
 								</h4>
 								<p className="font-medium text-secondary-foreground text-xs sm:text-sm">
-									Support
-									<br />
-									Always Here
+									Support Always Here
 								</p>
 							</div>
 						</div>
 
 						{/* Stat 4 */}
-						<div className="flex items-start gap-3">
+						<div className="flex flex-col items-center gap-2 text-center sm:flex-row sm:items-start sm:gap-3 sm:text-left">
 							<div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-gold/10">
 								<ShieldCheck className="h-5 w-5 text-brand-gold" />
 							</div>
 							<div>
 								<h4 className="font-bold text-foreground text-sm sm:text-base">
-									Secure &
+									Secure
 								</h4>
 								<p className="font-medium text-secondary-foreground text-xs sm:text-sm">
-									Reliable
-									<br />
-									Every Time
+									& Reliable Every Time
 								</p>
 							</div>
+						</div>
+					</div>
+
+					{/* Mobile Image */}
+					<div className="relative mt-12 block w-[100vw] left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] md:hidden">
+						<div className="relative w-full overflow-hidden">
+							<Image
+								alt="Our Services"
+								className="h-auto w-full object-cover"
+								height={600}
+								priority
+								src="/images/service-mobile-banner.png"
+								width={800}
+							/>
 						</div>
 					</div>
 				</div>

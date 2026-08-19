@@ -42,24 +42,24 @@ export function FeaturesSection() {
 			<div className="flex flex-col items-stretch gap-6 xl:flex-row">
 				{/* Main Features Card */}
 				<div className="flex-1 rounded-2xl border border-border/50 bg-background p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] sm:p-10">
-					<div className="grid h-full grid-cols-1 gap-y-12 md:grid-cols-2 lg:grid-cols-4 lg:gap-y-0 lg:divide-x lg:divide-border">
+					<div className="grid h-full grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-y-0 lg:divide-x lg:divide-border">
 						{features.map((feature, index) => {
 							const Icon = feature.icon;
 							return (
 								<div
-									className="flex h-full flex-col items-center px-4 text-center sm:px-6"
+									className="flex h-full flex-col items-center px-2 text-center sm:px-6"
 									key={index}
 								>
-									<div className="mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-secondary">
+									<div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-secondary sm:mb-5 sm:h-14 sm:w-14">
 										<Icon
-											className="h-6 w-6 text-brand-gold"
+											className="h-5 w-5 text-brand-gold sm:h-6 sm:w-6"
 											strokeWidth={1.5}
 										/>
 									</div>
-									<h3 className="mb-3 whitespace-nowrap font-bold text-base text-foreground sm:text-lg">
+									<h3 className="mb-2 font-bold text-foreground text-base sm:mb-3 sm:text-lg">
 										{feature.title}
 									</h3>
-									<p className="mb-6 flex-grow text-muted-foreground text-sm leading-relaxed sm:text-base">
+									<p className="mb-6 flex-grow text-muted-foreground text-xs leading-relaxed sm:text-base">
 										{feature.description}
 									</p>
 									<div className="mt-auto h-0.5 w-6 rounded-full bg-brand-gold-light" />

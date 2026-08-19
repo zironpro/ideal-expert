@@ -32,7 +32,7 @@ export function WhyChooseUsSection() {
 		<section className="relative w-full overflow-hidden bg-background py-8 sm:py-12">
 			<div className="container relative z-10">
 				{/* Top Header */}
-				<div className="mb-10 lg:mb-14">
+				<div className="mb-10 text-center md:text-left lg:mb-14">
 					<h3 className="mb-3 font-bold text-brand-gold text-sm uppercase tracking-widest sm:text-base">
 						Why Choose Us
 					</h3>
@@ -42,17 +42,17 @@ export function WhyChooseUsSection() {
 				</div>
 
 				{/* Features Row */}
-				<div className="relative w-full border-border/50 border-y py-8 lg:w-[65%] xl:w-[75%]">
-					<div className="grid grid-cols-1 gap-8 divide-border sm:grid-cols-2 xl:grid-cols-5 xl:gap-0 xl:divide-x">
+				<div className="relative w-full py-8 lg:w-[65%] xl:w-[75%]">
+					<div className="grid grid-cols-2 gap-x-4 gap-y-8 divide-border sm:grid-cols-2 xl:grid-cols-4 xl:gap-0 xl:divide-x">
 						{reasons.map((reason, index) => {
 							const Icon = reason.icon;
 							return (
 								<div
-									className="flex items-start gap-3 xl:px-4 last:xl:pr-0 first:xl:pl-0"
+									className="flex flex-col items-center gap-3 text-center sm:flex-row sm:items-start sm:gap-4 sm:text-left xl:px-4 last:xl:pr-0 first:xl:pl-0"
 									key={index}
 								>
 									<Icon
-										className="h-7 w-7 shrink-0 text-brand-gold"
+										className="h-8 w-8 shrink-0 text-brand-gold sm:h-7 sm:w-7"
 										strokeWidth={1.5}
 									/>
 									<div className="flex flex-col">
@@ -71,11 +71,11 @@ export function WhyChooseUsSection() {
 			</div>
 
 			{/* Right Illustration / Background Image */}
-			<div className="pointer-events-none absolute top-0 right-0 bottom-0 z-0 hidden w-[40%] items-center justify-end lg:flex">
-				<div className="relative h-[90%] max-h-[500px] w-full">
+			<div className="pointer-events-none relative mt-8 flex w-full items-center justify-center lg:absolute lg:bottom-0 lg:right-0 lg:top-0 lg:mt-0 lg:w-[40%] lg:justify-end z-0">
+				<div className="relative h-[250px] w-full max-w-md sm:h-[350px] lg:h-[90%] lg:max-h-[500px] lg:max-w-none">
 					<Image
 						alt="Technology and Trust Illustration"
-						className="object-contain object-right"
+						className="object-contain object-center lg:object-right"
 						fill
 						priority
 						src="/images/why-choose-us.png"

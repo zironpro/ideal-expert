@@ -10,7 +10,7 @@ import {
 export function HomePage() {
 	return (
 		<div className="min-h-screen bg-background font-sans text-foreground antialiased selection:bg-brand-navy selection:text-white">
-			<main className="flex flex-col gap-12 sm:gap-20">
+			<main className="flex flex-col gap-6 sm:gap-10">
 				<HeroSection />
 				<WhyChooseUsSection />
 				<FeaturesSection />

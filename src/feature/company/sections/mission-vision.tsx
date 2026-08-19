@@ -2,7 +2,7 @@ import { Check, Eye, Gem, Target } from "lucide-react";
 
 export function MissionVision() {
 	return (
-		<section className="relative bg-white py-16 md:py-24">
+		<section className="relative bg-white py-10 sm:py-16">
 			<div className="container">
 				{/* Section Header */}
 				<div className="mx-auto mb-16 max-w-2xl text-center">
@@ -21,10 +21,10 @@ export function MissionVision() {
 				{/* 3 Columns */}
 				<div className="grid grid-cols-1 gap-12 lg:grid-cols-3 lg:gap-8 lg:divide-x lg:divide-gray-100">
 					{/* Mission */}
-					<div className="flex flex-col lg:pr-8">
-						<div className="mb-6 flex items-center gap-4">
+					<div className="flex flex-col items-center text-center lg:items-start lg:pr-8 lg:text-left">
+						<div className="mb-4 flex flex-col items-center gap-3 lg:mb-6 lg:flex-row lg:gap-4">
 							<div className="flex text-brand-gold">
-								<Target className="h-10 w-10" strokeWidth={1.5} />
+								<Target className="h-12 w-12 lg:h-10 lg:w-10" strokeWidth={1.5} />
 							</div>
 							<h3 className="font-bold text-brand-navy text-xl">Our Mission</h3>
 						</div>
@@ -36,10 +36,10 @@ export function MissionVision() {
 					</div>
 
 					{/* Vision */}
-					<div className="flex flex-col lg:px-8">
-						<div className="mb-6 flex items-center gap-4">
+					<div className="flex flex-col items-center text-center lg:items-start lg:px-8 lg:text-left">
+						<div className="mb-4 flex flex-col items-center gap-3 lg:mb-6 lg:flex-row lg:gap-4">
 							<div className="flex text-brand-gold">
-								<Eye className="h-10 w-10" strokeWidth={1.5} />
+								<Eye className="h-12 w-12 lg:h-10 lg:w-10" strokeWidth={1.5} />
 							</div>
 							<h3 className="font-bold text-brand-navy text-xl">Our Vision</h3>
 						</div>
@@ -50,14 +50,14 @@ export function MissionVision() {
 					</div>
 
 					{/* Values */}
-					<div className="flex flex-col lg:pl-8">
-						<div className="mb-6 flex items-center gap-4">
+					<div className="flex flex-col items-center text-center lg:items-start lg:pl-8 lg:text-left">
+						<div className="mb-4 flex flex-col items-center gap-3 lg:mb-6 lg:flex-row lg:gap-4">
 							<div className="flex text-brand-gold">
-								<Gem className="h-10 w-10" strokeWidth={1.5} />
+								<Gem className="h-12 w-12 lg:h-10 lg:w-10" strokeWidth={1.5} />
 							</div>
 							<h3 className="font-bold text-brand-navy text-xl">Our Values</h3>
 						</div>
-						<ul className="flex flex-col gap-3">
+						<ul className="flex w-fit flex-col gap-3 text-left">
 							{[
 								"Integrity in every action",
 								"Commitment to our clients",

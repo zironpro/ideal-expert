@@ -81,7 +81,7 @@ export function OurJourney() {
 	];
 
 	return (
-		<section className="bg-[#FAF9F6] py-16 md:py-24">
+		<section className="bg-[#FAF9F6] py-10 sm:py-16">
 			<div className="container">
 				{/* Header */}
 				<div className="mx-auto mb-20 max-w-3xl text-center">
@@ -99,26 +99,31 @@ export function OurJourney() {
 				</div>
 
 				{/* Timeline */}
-				<div className="flex flex-col gap-12 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
+				<div className="flex flex-col gap-6 sm:gap-12 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
 					{timeline.map((step, idx) => (
 						<React.Fragment key={idx}>
 							{/* Step Card */}
-							<div className="relative z-10 flex w-full flex-col items-center text-center lg:w-[220px]">
-								<div className="mb-6 flex h-[88px] w-[88px] items-center justify-center rounded-full border border-brand-gold/30 bg-white text-brand-gold">
-									<step.icon className="h-8 w-8" strokeWidth={1.5} />
+							<div className="relative z-10 flex w-full items-start gap-4 text-left lg:w-[220px] lg:flex-col lg:items-center lg:text-center">
+								{/* Icon */}
+								<div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-brand-gold/30 bg-white text-brand-gold sm:h-14 sm:w-14 lg:mb-6 lg:h-[88px] lg:w-[88px]">
+									<step.icon className="h-5 w-5 sm:h-6 sm:w-6 lg:h-8 lg:w-8" strokeWidth={1.5} />
 								</div>
-								<span className="mb-2 font-bold text-brand-gold text-lg">
-									0{idx + 1}
-								</span>
-								<h4 className="mb-3 font-bold text-base text-brand-navy sm:text-lg">
-									{step.title}
-								</h4>
-								<p className="px-4 text-gray-500 text-xs leading-relaxed sm:text-sm">
-									{step.description}
-								</p>
+
+								{/* Content */}
+								<div className="flex-1 lg:px-4">
+									<h4 className="mb-1 flex flex-row items-center gap-2 font-bold text-sm text-brand-navy sm:text-base lg:mb-3 lg:flex-col lg:text-lg">
+										<span className="text-brand-gold lg:mb-2 lg:text-lg">
+											0{idx + 1}<span className="lg:hidden">.</span>
+										</span>
+										{step.title}
+									</h4>
+									<p className="text-gray-500 text-xs leading-relaxed sm:text-sm">
+										{step.description}
+									</p>
+								</div>
 							</div>
 
-							{/* Connector Line */}
+							{/* Connector Line (Desktop Only) */}
 							{idx < timeline.length - 1 && (
 								<div className="relative z-0 -mx-8 hidden h-[88px] flex-1 items-center justify-center text-brand-gold/40 lg:flex">
 									<div className="mx-1 w-full border-current border-t-[2px] border-dashed" />
@@ -130,11 +135,11 @@ export function OurJourney() {
 				</div>
 
 				{/* Bottom Bar */}
-				<div className="mt-24 rounded-3xl border border-brand-gold/10 bg-white p-8 shadow-sm lg:p-12">
-					<div className="grid grid-cols-1 gap-12 md:grid-cols-3 lg:grid-cols-5 lg:gap-0 lg:divide-x lg:divide-brand-gold/20">
+				<div className="mt-16 rounded-3xl border border-brand-gold/10 bg-white p-6 shadow-sm sm:mt-24 sm:p-8 lg:p-12">
+					<div className="grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-3 lg:grid-cols-5 lg:gap-0 lg:divide-x lg:divide-brand-gold/20">
 						{features.map((feature, idx) => (
 							<div
-								className="flex flex-col items-center text-center lg:px-6"
+								className="flex flex-col items-center text-center lg:px-6 last:col-span-2 last:mx-auto last:max-w-[200px] sm:last:col-span-1 sm:last:max-w-none sm:last:mx-0"
 								key={idx}
 							>
 								<feature.icon

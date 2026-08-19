@@ -30,7 +30,7 @@ export function ContactFormSection() {
 	];
 
 	return (
-		<section className="py-16 md:py-24" id="form-section">
+		<section className="py-10 sm:py-16" id="form-section">
 			<div className="container">
 				<div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
 					{/* Left: Contact Form */}
