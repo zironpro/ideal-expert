@@ -38,7 +38,7 @@ export function CtaSection() {
 						<div className="flex w-full flex-col gap-4 sm:flex-row sm:items-center mt-2">
 							<Link
 								className="group flex items-center justify-between gap-4 rounded-xl bg-[#D4A346] px-6 py-4 font-semibold text-white shadow-lg transition-all hover:bg-[#c2933d] hover:shadow-[#D4A346]/20"
-								href="#quote"
+								href="/quote"
 							>
 								Get a Quote
 								<ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
@@ -46,7 +46,7 @@ export function CtaSection() {
 
 							<Link
 								className="group flex items-center justify-between gap-4 rounded-xl border border-[#D4A346]/60 bg-[#0A0A0A] px-6 py-4 font-semibold text-white transition-all hover:border-[#D4A346] hover:bg-white/5"
-								href="#contact"
+								href="/contact"
 							>
 								Talk to an Expert
 								<Headset className="h-5 w-5 text-white/90 transition-colors group-hover:text-white" />

@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 
-import { CheckCircle2, Clock, FileText } from "lucide-react";
+import { CheckCircle2, Clock, FileText, Globe } from "lucide-react";
 
 export function QuoteHero() {
 	const features = [
@@ -21,6 +21,11 @@ export function QuoteHero() {
 			title: "Reliable Service",
 			description: "Trusted by businesses worldwide",
 		},
+		{
+			icon: Globe,
+			title: "Global Reach",
+			description: "Shipping to over 120+ countries",
+		},
 	];
 
 	return (
@@ -38,7 +43,7 @@ export function QuoteHero() {
 			<div className="container relative z-10 flex flex-col items-center justify-center text-center">
 				{/* Hero Content */}
 				<div className="flex max-w-3xl flex-col items-center">
-					<h1 className="mb-6 font-medium text-5xl text-brand-navy leading-tight sm:text-6xl lg:text-7xl">
+					<h1 className="mb-6 font-medium text-4xl text-brand-navy leading-tight sm:text-5xl lg:text-7xl">
 						Your Freight Quote, <br />
 						Delivered <span className="text-brand-gold">Instantly.</span>
 					</h1>
@@ -48,7 +53,7 @@ export function QuoteHero() {
 					</p>
 
 					{/* Features Grid */}
-					<div className="grid grid-cols-1 gap-10 sm:grid-cols-3 md:gap-12">
+					<div className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-10 md:grid-cols-4 md:gap-12">
 						{features.map((feature, idx) => (
 							<div
 								className="flex flex-col items-center gap-4 text-center"

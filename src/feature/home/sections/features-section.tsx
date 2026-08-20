@@ -83,7 +83,7 @@ export function FeaturesSection() {
 							</p>
 							<Link
 								className="group inline-flex items-center gap-2 rounded-md bg-white px-4 py-2.5 font-semibold text-[#D4A346] text-xs shadow-sm transition-colors hover:bg-white/90 sm:text-sm"
-								href="#contact"
+								href="/contact"
 							>
 								Talk to an Expert
 								<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

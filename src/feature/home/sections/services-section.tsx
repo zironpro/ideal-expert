@@ -15,43 +15,7 @@ import {
 	Truck,
 } from "lucide-react";
 
-const services = [
-	{
-		title: "Air Freight",
-		description:
-			"Fast and reliable air transportation for your time-sensitive shipments.",
-		icon: Plane,
-		image: "/images/air-freight.png",
-	},
-	{
-		title: "Land Freight",
-		description:
-			"Efficient truckload and LTL delivery solutions across regions.",
-		icon: Truck,
-		image: "/images/land-freight.png",
-	},
-	{
-		title: "Sea Freight",
-		description:
-			"Cost-effective FCL & LCL ocean shipping with global coverage.",
-		icon: Ship,
-		image: "/images/sea-freight.png",
-	},
-	{
-		title: "Customs Clearance",
-		description:
-			"Smooth and compliant customs processing to keep your business moving.",
-		icon: ShieldCheck,
-		image: "/images/custom-clearance.png",
-	},
-	{
-		title: "Documentation Support",
-		description:
-			"Comprehensive assistance with all your shipping and trade paperwork.",
-		icon: FileText,
-		image: "/images/documentation-support.png",
-	},
-];
+import { servicesData } from "@/feature/services/data/services";
 
 export function ServicesSection() {
 	const scrollContainerRef = useRef<HTMLDivElement>(null);
@@ -151,7 +115,7 @@ export function ServicesSection() {
 					ref={scrollContainerRef}
 				>
 					<div className="flex w-max gap-6">
-						{services.map((service, index) => {
+						{servicesData.map((service, index) => {
 							const Icon = service.icon;
 							return (
 								<div
@@ -174,7 +138,7 @@ export function ServicesSection() {
 											<Link
 												className="inline-flex items-center gap-2 font-semibold text-brand-gold text-sm transition-colors hover:text-brand-gold-dark sm:text-base"
 												draggable={false}
-												href={`#service-${index}`}
+												href={service.link}
 												onClick={(e) => {
 													if (isDragging.current) {
 														e.preventDefault();

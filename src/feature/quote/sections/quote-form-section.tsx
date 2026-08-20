@@ -19,7 +19,7 @@ export function QuoteFormSection() {
 				<div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
 					{/* Left: Form */}
 					<div className="flex flex-col lg:col-span-8">
-						<div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8 md:p-10">
+						<div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm sm:p-8 md:p-10">
 							{/* Form Header */}
 							<div className="mb-8 flex flex-col gap-4 border-gray-100 border-b pb-6 sm:flex-row sm:items-start sm:justify-between">
 								<div className="flex items-start gap-4">
@@ -182,7 +182,7 @@ export function QuoteFormSection() {
 									<label className="font-semibold text-brand-navy text-sm">
 										Dimensions (L x W x H)
 									</label>
-									<div className="grid grid-cols-3 gap-4">
+									<div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
 										<input
 											className="w-full rounded-lg border border-gray-200 bg-white px-4 py-3 text-gray-800 text-sm outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold"
 											placeholder="Length (cm)"
@@ -236,7 +236,7 @@ export function QuoteFormSection() {
 					{/* Right: Sidebars */}
 					<div className="flex flex-col gap-8 lg:col-span-4">
 						{/* Why Get a Quote Card */}
-						<div className="rounded-2xl bg-brand-navy p-8">
+						<div className="rounded-2xl bg-brand-navy p-6 sm:p-8">
 							<h3 className="mb-4 font-bold text-3xl text-white sm:text-4xl">
 								Why Get a Quote From Us?
 							</h3>
@@ -299,7 +299,7 @@ export function QuoteFormSection() {
 						</div>
 
 						{/* What Happens Next Card */}
-						<div className="rounded-2xl border border-gray-200 bg-white p-8 shadow-sm">
+						<div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
 							<h3 className="mb-6 font-bold text-brand-navy text-2xl sm:text-3xl">
 								What Happens Next?
 							</h3>
