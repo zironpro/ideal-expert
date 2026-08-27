@@ -56,7 +56,7 @@ export function FeaturesSection() {
 											strokeWidth={1.5}
 										/>
 									</div>
-									<h3 className="mb-2 font-bold text-foreground text-base sm:mb-3 sm:text-lg">
+									<h3 className="mb-2 font-bold text-base text-foreground sm:mb-3 sm:text-lg">
 										{feature.title}
 									</h3>
 									<p className="mb-6 flex-grow text-muted-foreground text-xs leading-relaxed sm:text-base">

@@ -11,7 +11,10 @@ const footerLinks = {
 		{ name: "Land Freight", href: "/service-page/land-freight" },
 		{ name: "Sea Freight", href: "/service-page/sea-freight" },
 		{ name: "Customs Clearance", href: "/service-page/customs-clearance" },
-		{ name: "Documentation Support", href: "/service-page/documentation-support" },
+		{
+			name: "Documentation Support",
+			href: "/service-page/documentation-support",
+		},
 	],
 	solutions: [
 		{ name: "Door-to-Door Delivery", href: "/service-page" },
@@ -60,18 +63,26 @@ export function Footer() {
 							<li className="flex items-start gap-3">
 								<MapPin className="mt-0.5 h-5 w-5 shrink-0 text-brand-gold" />
 								<span>
-									Office 2104, HDS Business Center,
-									<br />
-									JLT, Dubai, UAE
+									Dubai, UAE
 								</span>
 							</li>
 							<li className="flex items-center gap-3">
 								<Phone className="h-5 w-5 shrink-0 text-brand-gold" />
-								<span>+971 4 123 4567</span>
+								<Link
+									className="transition-colors hover:text-brand-gold"
+									href="tel:+971507548488"
+								>
+									+971 50 754 8488
+								</Link>
 							</li>
 							<li className="flex items-center gap-3">
 								<Mail className="h-5 w-5 shrink-0 text-brand-gold" />
-								<span>info@idealexpertcargo.com</span>
+								<Link
+									className="transition-colors hover:text-brand-gold"
+									href="mailto:Info@idealexpert.ae"
+								>
+									Info@idealexpert.ae
+								</Link>
 							</li>
 						</ul>
 					</div>
@@ -171,11 +182,11 @@ export function Footer() {
 							Rights Reserved.
 						</p>
 						<div className="flex flex-wrap items-center justify-center gap-4 text-white/60 text-xs">
-							<Link className="transition-colors hover:text-white" href="#">
+							<Link className="transition-colors hover:text-white" href="/privacy">
 								Privacy Policy
 							</Link>
 							<span>|</span>
-							<Link className="transition-colors hover:text-white" href="#">
+							<Link className="transition-colors hover:text-white" href="/terms">
 								Terms & Conditions
 							</Link>
 							<span>|</span>

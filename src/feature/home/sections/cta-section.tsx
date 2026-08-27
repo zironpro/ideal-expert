@@ -14,7 +14,7 @@ export function CtaSection() {
 					<div className="relative h-[250px] w-full shrink-0 sm:h-[350px] lg:h-[400px] lg:w-[45%] xl:w-[50%]">
 						<Image
 							alt="Ideal Expert Logistics"
-							className="object-contain object-center lg:object-left p-4 lg:p-8"
+							className="object-contain object-center p-4 lg:object-left lg:p-8"
 							fill
 							priority
 							src="/images/cta.png"
@@ -26,7 +26,8 @@ export function CtaSection() {
 						{/* Text Content */}
 						<div className="max-w-2xl">
 							<h2 className="mb-4 font-bold text-3xl text-white leading-tight sm:text-4xl md:text-[2.5rem] lg:text-[2.75rem]">
-								Ready to <span className="text-brand-gold">Simplify</span> Your Logistics?
+								Ready to <span className="text-brand-gold">Simplify</span> Your
+								Logistics?
 							</h2>
 							<p className="max-w-md text-sm text-white/70 leading-relaxed sm:text-base">
 								Partner with Ideal Expert Cargo LLC and experience logistics
@@ -35,7 +36,7 @@ export function CtaSection() {
 						</div>
 
 						{/* Action Buttons */}
-						<div className="flex w-full flex-col gap-4 sm:flex-row sm:items-center mt-2">
+						<div className="mt-2 flex w-full flex-col gap-4 sm:flex-row sm:items-center">
 							<Link
 								className="group flex items-center justify-between gap-4 rounded-xl bg-[#D4A346] px-6 py-4 font-semibold text-white shadow-lg transition-all hover:bg-[#c2933d] hover:shadow-[#D4A346]/20"
 								href="/quote"

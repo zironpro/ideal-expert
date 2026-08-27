@@ -34,7 +34,7 @@ export function HeroSection() {
 					</h3>
 
 					{/* Headline */}
-					<h1 className="mb-6 font-medium text-4xl leading-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
+					<h1 className="mb-6 font-medium text-4xl text-foreground leading-tight sm:text-5xl md:text-6xl lg:text-7xl">
 						Moving Businesses <br className="hidden sm:block" />
 						<span className="text-brand-gold">Beyond</span> Boundaries
 					</h1>
@@ -63,7 +63,6 @@ export function HeroSection() {
 							<Headset className="h-4 w-4 text-brand-gold transition-transform group-hover:scale-110 sm:h-5 sm:w-5" />
 						</Link>
 					</div>
-
 
 					{/* Stats / Features */}
 					<div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4 sm:gap-6">
@@ -129,7 +128,7 @@ export function HeroSection() {
 					</div>
 
 					{/* Mobile Image */}
-					<div className="relative mt-12 block w-[100vw] left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] md:hidden">
+					<div className="relative right-1/2 left-1/2 mt-12 -mr-[50vw] -ml-[50vw] block w-[100vw] md:hidden">
 						<div className="relative w-full overflow-hidden">
 							<Image
 								alt="Hero"

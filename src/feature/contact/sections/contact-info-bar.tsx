@@ -7,18 +7,18 @@ export function ContactInfoBar() {
 		{
 			icon: MapPin,
 			title: "Our Location",
-			description: "Office 2104, HDS Business Center, JLT, Dubai, UAE",
+			description: "Dubai, UAE",
 			link: { text: "View on Map", url: "#map" },
 		},
 		{
 			icon: Phone,
 			title: "Phone",
-			description: "+971 4 123 4567\nMon - Sat | 9:00 AM - 6:00 PM",
+			description: "+971 50 754 8488\nMon - Sat | 9:00 AM - 6:00 PM",
 		},
 		{
 			icon: Mail,
 			title: "Email",
-			description: "info@idealexpertcargo.com\nWe reply within 24 hours",
+			description: "Info@idealexpert.ae\nWe reply within 24 hours",
 		},
 		{
 			icon: Globe,
@@ -28,7 +28,7 @@ export function ContactInfoBar() {
 		{
 			icon: Headset,
 			title: "Support (24/7)",
-			description: "+971 52 987 6543\nRound-the-clock support",
+			description: "+971 50 754 8488\nRound-the-clock support",
 		},
 	];
 
