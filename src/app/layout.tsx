@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Outfit, Plus_Jakarta_Sans } from "next/font/google";
 
-import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
+import { Navbar } from "@/components/layout/navbar";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -18,8 +18,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-	title: "Ideal Expert & Expert Cargo LLC",
-	description: "World-class expert advisory and logistics solutions.",
+	title: "Ideal Expert Cargo LLC - Premier Freight & Logistics in Dubai",
+	description:
+		"Reliable freight forwarding, customs clearance, and global logistics solutions. Partner with Ideal Expert Cargo LLC for seamless end-to-end supply chain management.",
 };
 
 export default function RootLayout({
@@ -29,8 +30,8 @@ export default function RootLayout({
 }>) {
 	return (
 		<html
-			lang="en"
 			className={`${outfit.variable} ${plusJakartaSans.variable} h-full antialiased`}
+			lang="en"
 		>
 			<body className="flex min-h-full flex-col font-sans">
 				<Navbar />
