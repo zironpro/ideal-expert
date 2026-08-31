@@ -11,7 +11,7 @@ export default function CompanyPage() {
 			<CompanyHero />
 			<MissionVision />
 			<OurJourney />
-			<OurLeadership />
+			{/* <OurLeadership /> */}
 			<CtaSection />
 		</main>
 	);

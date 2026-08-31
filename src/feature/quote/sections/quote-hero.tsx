@@ -24,7 +24,7 @@ export function QuoteHero() {
 		{
 			icon: Globe,
 			title: "Global Reach",
-			description: "Shipping to over 120+ countries",
+			description: "Shipping to 120+ countries",
 		},
 	];
 

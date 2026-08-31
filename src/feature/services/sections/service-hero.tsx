@@ -71,7 +71,7 @@ export function ServiceHero() {
 									120+
 								</h4>
 								<p className="font-medium text-secondary-foreground text-xs sm:text-sm">
-									Countries Covered
+									Countries Served
 								</p>
 							</div>
 						</div>
@@ -100,8 +100,8 @@ export function ServiceHero() {
 								<h4 className="font-bold text-foreground text-sm sm:text-base">
 									24/7
 								</h4>
-								<p className="font-medium text-secondary-foreground text-xs sm:text-sm">
-									Support Always Here
+								<p className="font-bold text-secondary-foreground text-xs sm:text-sm">
+									Support Available
 								</p>
 							</div>
 						</div>
@@ -116,7 +116,7 @@ export function ServiceHero() {
 									Secure
 								</h4>
 								<p className="font-medium text-secondary-foreground text-xs sm:text-sm">
-									& Reliable Every Time
+									Reliable Every Time
 								</p>
 							</div>
 						</div>

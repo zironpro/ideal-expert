@@ -30,7 +30,7 @@ export function MissionVision() {
 						</div>
 						<p className="text-gray-600 text-sm leading-relaxed sm:text-base">
 							To deliver end-to-end logistics solutions with excellence,
-							ensuring our clients&apos; cargo reaches its destination safely,
+							ensuring each client's cargo reaches its destination safely,
 							on time, every time.
 						</p>
 					</div>

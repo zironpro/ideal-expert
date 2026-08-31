@@ -20,18 +20,18 @@ const features = [
 	},
 	{
 		title: "Reliable Service",
-		description: "Consistent, dependable delivery you can trust every time.",
+		description: "Consistent and dependable delivery you can trust.",
 		icon: ShieldCheck,
 	},
 	{
 		title: "Cost Efficiency",
-		description: "Optimized routes and processes to reduce cost and save more.",
+		description: "Optimized routes and processes that reduce costs and improve efficiency.",
 		icon: CircleDollarSign,
 	},
 	{
 		title: "Customer First",
 		description:
-			"Dedicated support and custom solutions built around your needs.",
+			"Dedicated support and customized solutions built around your needs.",
 		icon: Headset,
 	},
 ];

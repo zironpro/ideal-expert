@@ -93,7 +93,7 @@ export const servicesData: ServiceData[] = [
 			},
 			{
 				title: "Special Cargo Handling",
-				description: "Expert handling of valuables, fragile, perishable, and dangerous goods.",
+				description: "Expert handling of valuable, fragile, perishable, and dangerous goods.",
 				image: "/images/container.webp",
 				icon: ShieldAlert
 			},
@@ -115,7 +115,7 @@ export const servicesData: ServiceData[] = [
 		link: "/service-page/land-freight",
 		slugImage: "/images/land-freight-slug.png",
 		slugImageMobile: "/images/land-freight-mobile.png",
-		heroDescription: "Seamless and efficient road transportation network providing reliable delivery across the entire region, day and night.",
+		heroDescription: "A seamless and efficient road transportation network that provides reliable delivery across the region, day and night.",
 		stats: [
 			{ icon: Truck, title: "Modern Fleet", description: "500+ Vehicles" },
 			{ icon: Clock, title: "Punctual Delivery", description: "99% On-Time" },
@@ -136,7 +136,7 @@ export const servicesData: ServiceData[] = [
 		subServices: [
 			{
 				title: "FTL Transportation",
-				description: "Dedicated trucks for your large shipments ensuring direct and fast delivery.",
+				description: "Dedicated trucks for your large shipments, ensuring direct and fast delivery.",
 				image: "/images/truck.png",
 				icon: Truck
 			},
@@ -173,15 +173,15 @@ export const servicesData: ServiceData[] = [
 		heroDescription: "Economical and reliable ocean shipping solutions designed for large-volume global trade. We navigate the complexities so you don't have to.",
 		stats: [
 			{ icon: Ship, title: "Major Ports", description: "Global Network" },
-			{ icon: TrendingUp, title: "Cost Effective", description: "Optimized Rates" },
-			{ icon: ShieldCheck, title: "Safe Stowage", description: "Damage Free" },
-			{ icon: FileText, title: "Full Clearance", description: "Hassle Free" }
+			{ icon: TrendingUp, title: "Cost-Effective", description: "Optimized Rates" },
+			{ icon: ShieldCheck, title: "Safe Stowage", description: "Damage-Free" },
+			{ icon: FileText, title: "Full Clearance", description: "Hassle-Free" }
 		],
 		contentTitle: "Global Ocean Freight Solutions for Every Volume",
-		contentDescription: "From full container loads to specialized breakbulk, our strong partnerships with major shipping lines guarantee space, competitive rates, and reliable transit times.",
+		contentDescription: "From full container loads to specialized breakbulk, our strong partnerships with major shipping lines help secure capacity, competitive rates, and reliable transit times.",
 		checkmarks: [
 			"Full Container Load (FCL)",
-			"Less than Container Load (LCL)",
+			"Less-than-Container Load (LCL)",
 			"Roll-on/Roll-off (RoRo) shipping",
 			"Breakbulk and oversized cargo",
 			"Port-to-port and door-to-door delivery",
@@ -228,14 +228,14 @@ export const servicesData: ServiceData[] = [
 		heroDescription: "Navigate complex regulatory requirements effortlessly with our expert customs brokerage services, ensuring your shipments are never delayed.",
 		stats: [
 			{ icon: BadgeCheck, title: "Fully Licensed", description: "Certified Brokers" },
-			{ icon: Clock, title: "Fast Clearance", description: "Same Day Processing" },
-			{ icon: FileText, title: "100% Compliant", description: "Zero Penalties" },
+			{ icon: Clock, title: "Fast Clearance", description: "Same-Day Processing" },
+			{ icon: FileText, title: "Compliance-Focused", description: "Reduced Risk of Penalties" },
 			{ icon: Globe, title: "Global Expertise", description: "International Rules" }
 		],
 		contentTitle: "Expert Customs Brokerage and Compliance",
 		contentDescription: "Our licensed customs brokers stay up-to-date with the latest trade regulations and tariffs, taking the stress out of cross-border shipments and mitigating compliance risks.",
 		checkmarks: [
-			"Import and export clearance",
+			"Import and export customs clearance",
 			"Tariff classification & valuation",
 			"Duty and tax calculation",
 			"Regulatory compliance consulting",
@@ -252,7 +252,7 @@ export const servicesData: ServiceData[] = [
 			},
 			{
 				title: "Export Declarations",
-				description: "Accurate filing of export documentation complying with destination rules.",
+				description: "Accurate preparation and filing of export documentation in compliance with destination-country regulations.",
 				image: "/images/documentation-support.png",
 				icon: FileText
 			},
@@ -288,26 +288,26 @@ export const servicesData: ServiceData[] = [
 			{ icon: Box, title: "All Cargo Types", description: "Versatile Support" }
 		],
 		contentTitle: "Seamless Documentation for Global Trade",
-		contentDescription: "Missing or incorrect paperwork is the leading cause of shipping delays. Our dedicated documentation team ensures every form, certificate, and bill is perfectly prepared.",
+		contentDescription: "Missing or incorrect paperwork is the leading cause of shipping delays. Our dedicated documentation team ensures every form, certificate, and bill is accurately prepared.",
 		checkmarks: [
 			"Bill of Lading (B/L) preparation",
 			"Commercial invoice & packing lists",
 			"Certificates of Origin processing",
-			"Letters of Credit compliance",
-			"Dangerous Goods declarations",
+			"Letter of Credit compliance",
+			"Dangerous goods declarations",
 			"Insurance certificates",
 			"Legalization & consular services",
 		],
 		subServices: [
 			{
-				title: "Letter of Credit",
+				title: "Letters of Credit",
 				description: "Expert handling of bank documentation to ensure prompt payment.",
 				image: "/images/documentation-support.png",
 				icon: FileText
 			},
 			{
 				title: "Certificates of Origin",
-				description: "Procurement and stamping of necessary origin documents from chambers of commerce.",
+				description: "Preparation, processing, and stamping of necessary origin documents from chambers of commerce.",
 				image: "/images/feature-img.png",
 				icon: BadgeCheck
 			},

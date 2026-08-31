@@ -7,7 +7,7 @@ export function ContactFormSection() {
 		{
 			icon: Zap,
 			title: "Quick Response",
-			description: "We respond to all inquiries within 24 working hours.",
+			description: "We respond to all inquiries within one business day.",
 		},
 		{
 			icon: User,

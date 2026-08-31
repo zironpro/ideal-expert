@@ -18,7 +18,10 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-	title: "Ideal Expert Cargo LLC - Premier Freight & Logistics in Dubai",
+	title: {
+		template: "%s | Ideal Expert Cargo LLC",
+		default: "Ideal Expert Cargo LLC",
+	},
 	description:
 		"Reliable freight forwarding, customs clearance, and global logistics solutions. Partner with Ideal Expert Cargo LLC for seamless end-to-end supply chain management.",
 };

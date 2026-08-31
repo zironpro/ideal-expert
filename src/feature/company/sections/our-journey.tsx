@@ -32,7 +32,7 @@ export function OurJourney() {
 			icon: Users,
 			title: "Growing Together",
 			description:
-				"We aim to grow with our clients, supporting their business with smart and scalable solutions.",
+				"We aim to grow with our clients, supporting their businesses with smart and scalable solutions.",
 		},
 		{
 			icon: Globe,
@@ -53,11 +53,11 @@ export function OurJourney() {
 			icon: Rocket,
 			title: "Starting Strong",
 			description:
-				"A new beginning with a clear vision and strong foundations.",
+				"A new beginning with a clear vision and a strong foundation.",
 		},
 		{
 			icon: Handshake,
-			title: "Customer Focused",
+			title: "Customer-Focused",
 			description: "We put our customers at the center of everything we do.",
 		},
 		{

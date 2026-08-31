@@ -79,16 +79,16 @@ export function Footer() {
 								<Mail className="h-5 w-5 shrink-0 text-brand-gold" />
 								<Link
 									className="transition-colors hover:text-brand-gold"
-									href="mailto:Info@idealexpert.ae"
+									href="mailto:info@idealexpert.ae"
 								>
-									Info@idealexpert.ae
+									info@idealexpert.ae
 								</Link>
 							</li>
 						</ul>
 					</div>
 
-					{/* Column 2: Links (Services, Solutions, Company, Social) */}
-					<div className="grid grid-cols-2 gap-8 sm:grid-cols-4 lg:col-span-9 lg:border-brand-gold/20 lg:border-l lg:pl-8">
+					{/* Column 2: Links (Services, Solutions, Company) */}
+					<div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-9 lg:border-brand-gold/20 lg:border-l lg:pl-8">
 						{/* Services */}
 						<div>
 							<h3 className="mb-6 font-bold text-foreground uppercase tracking-wider">
@@ -149,7 +149,7 @@ export function Footer() {
 							</ul>
 						</div>
 
-						{/* Social */}
+						{/* Social - Temporarily Commented Out
 						<div>
 							<h3 className="mb-6 font-bold text-foreground uppercase tracking-wider">
 								Social
@@ -168,6 +168,7 @@ export function Footer() {
 								))}
 							</ul>
 						</div>
+						*/}
 					</div>
 				</div>
 			</div>
@@ -179,7 +180,7 @@ export function Footer() {
 					<div className="flex flex-col items-center gap-2 text-center lg:items-start lg:text-left">
 						<p className="text-sm text-white/80">
 							&copy; {new Date().getFullYear()} Ideal Expert Cargo LLC. All
-							Rights Reserved.
+							rights reserved.
 						</p>
 						<div className="flex flex-wrap items-center justify-center gap-4 text-white/60 text-xs">
 							<Link className="transition-colors hover:text-white" href="/privacy">
@@ -189,10 +190,10 @@ export function Footer() {
 							<Link className="transition-colors hover:text-white" href="/terms">
 								Terms & Conditions
 							</Link>
-							<span>|</span>
+							{/* <span>|</span>
 							<Link className="transition-colors hover:text-white" href="#">
 								Sitemap
-							</Link>
+							</Link> */}
 						</div>
 					</div>
 					<div className="flex items-center text-sm text-white/60">

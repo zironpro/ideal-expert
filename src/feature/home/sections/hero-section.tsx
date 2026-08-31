@@ -105,8 +105,8 @@ export function HeroSection() {
 								<h4 className="font-bold text-foreground text-sm sm:text-base">
 									24/7
 								</h4>
-								<p className="font-medium text-secondary-foreground text-xs sm:text-sm">
-									Support Always Here
+								<p className="font-bold text-secondary-foreground text-xs sm:text-sm">
+									Support Available
 								</p>
 							</div>
 						</div>
@@ -121,7 +121,7 @@ export function HeroSection() {
 									Secure
 								</h4>
 								<p className="font-medium text-secondary-foreground text-xs sm:text-sm">
-									& Reliable Every Time
+									Reliable Every Time
 								</p>
 							</div>
 						</div>

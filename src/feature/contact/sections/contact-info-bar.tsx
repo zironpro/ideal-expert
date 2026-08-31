@@ -8,27 +8,25 @@ export function ContactInfoBar() {
 			icon: MapPin,
 			title: "Our Location",
 			description: "Dubai, UAE",
-			link: { text: "View on Map", url: "#map" },
+			link: { text: "View on the Map", url: "#map" },
 		},
 		{
 			icon: Phone,
 			title: "Phone",
-			description: "+971 50 754 8488\nMon - Sat | 9:00 AM - 6:00 PM",
+			description: "Mon - Sat | 9:00 AM - 6:00 PM",
+			link: { text: "+971 50 754 8488", url: "tel:+971507548488" },
 		},
 		{
 			icon: Mail,
 			title: "Email",
-			description: "Info@idealexpert.ae\nWe reply within 24 hours",
+			description: "We reply within one business day",
+			link: { text: "info@idealexpert.ae", url: "mailto:info@idealexpert.ae" },
 		},
 		{
 			icon: Globe,
 			title: "Website",
-			description: "www.idealexpertcargo.com\nVisit our website",
-		},
-		{
-			icon: Headset,
-			title: "Support (24/7)",
-			description: "+971 50 754 8488\nRound-the-clock support",
+			description: "Visit our website",
+			link: { text: "www.idealexpert.ae", url: "https://www.idealexpert.ae" },
 		},
 	];
 
@@ -36,7 +34,7 @@ export function ContactInfoBar() {
 		<section className="relative z-30 px-4 pt-16 md:px-6 md:pt-24">
 			<div className="container mx-auto">
 				<div className="rounded-2xl border border-gray-100 bg-white p-6 shadow-xl lg:p-8">
-					<div className="grid grid-cols-1 gap-8 md:grid-cols-3 lg:grid-cols-5 lg:gap-0 lg:divide-x lg:divide-gray-100">
+					<div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-gray-100">
 						{infoItems.map((item, index) => (
 							<div className="flex flex-col gap-4 lg:px-6" key={index}>
 								<div className="flex items-center gap-4">

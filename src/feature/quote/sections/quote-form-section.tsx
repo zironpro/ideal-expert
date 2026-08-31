@@ -63,7 +63,7 @@ export function QuoteFormSection() {
 										<select className="w-full rounded-lg border border-gray-200 bg-white px-4 py-3 text-gray-800 text-sm outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold">
 											<option value="">Select Shipment Type</option>
 											<option value="lcl">
-												LCL (Less than Container Load)
+												LCL (Less-than-Container Load)
 											</option>
 											<option value="fcl">FCL (Full Container Load)</option>
 										</select>
@@ -170,8 +170,8 @@ export function QuoteFormSection() {
 												type="number"
 											/>
 											<select className="rounded-r-lg border-gray-200 border-l bg-gray-50 px-3 text-gray-600 text-sm outline-none">
-												<option value="kg">Kg</option>
-												<option value="lbs">Lbs</option>
+												<option value="kg">kg</option>
+												<option value="lbs">lbs</option>
 											</select>
 										</div>
 									</div>
@@ -224,8 +224,7 @@ export function QuoteFormSection() {
 									<div className="flex items-center gap-3 text-gray-500">
 										<Lock className="h-5 w-5 shrink-0" />
 										<p className="text-xs sm:text-sm">
-											Your information is secure and <br />
-											will only be used for your request.
+											Your information is secure and will only be used for your request.
 										</p>
 									</div>
 								</div>
