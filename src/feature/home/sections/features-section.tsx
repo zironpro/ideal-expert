@@ -13,25 +13,18 @@ import {
 
 const features = [
 	{
-		title: "Smart Solutions",
-		description:
-			"Technology-driven logistics designed for efficiency, visibility and control.",
-		icon: Truck,
-	},
-	{
 		title: "Reliable Service",
-		description: "Consistent and dependable delivery you can trust.",
+		description: "Dependable delivery you can trust.",
 		icon: ShieldCheck,
 	},
 	{
 		title: "Cost Efficiency",
-		description: "Optimized routes and processes that reduce costs and improve efficiency.",
+		description: "Optimized routes that reduce costs.",
 		icon: CircleDollarSign,
 	},
 	{
 		title: "Customer First",
-		description:
-			"Dedicated support and customized solutions built around your needs.",
+		description: "Customized solutions built for you.",
 		icon: Headset,
 	},
 ];
@@ -41,13 +34,13 @@ export function FeaturesSection() {
 		<section className="container relative z-20 py-8 sm:py-12">
 			<div className="flex flex-col items-stretch gap-6 xl:flex-row">
 				{/* Main Features Card */}
-				<div className="flex-1 rounded-2xl border border-border/50 bg-background p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] sm:p-10">
-					<div className="grid h-full grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-y-0 lg:divide-x lg:divide-border">
+				<div className="flex-1 rounded-2xl border border-border/50 bg-background p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] sm:p-8 lg:p-6 xl:p-8">
+					<div className="grid h-full grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-2 lg:grid-cols-3 lg:gap-y-0 lg:divide-x lg:divide-border">
 						{features.map((feature, index) => {
 							const Icon = feature.icon;
 							return (
 								<div
-									className="flex h-full flex-col items-center px-2 text-center sm:px-6"
+									className="flex h-full flex-col items-center px-2 text-center sm:px-4 lg:px-3 xl:px-4"
 									key={index}
 								>
 									<div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-secondary sm:mb-5 sm:h-14 sm:w-14">
@@ -56,10 +49,10 @@ export function FeaturesSection() {
 											strokeWidth={1.5}
 										/>
 									</div>
-									<h3 className="mb-2 font-bold text-base text-foreground sm:mb-3 sm:text-lg">
+									<h3 className="mb-2 font-bold text-lg text-foreground sm:mb-3 sm:text-xl">
 										{feature.title}
 									</h3>
-									<p className="mb-6 flex-grow text-muted-foreground text-xs leading-relaxed sm:text-base">
+									<p className="mb-6 flex-grow text-muted-foreground text-sm leading-relaxed sm:text-base">
 										{feature.description}
 									</p>
 									<div className="mt-auto h-0.5 w-6 rounded-full bg-brand-gold-light" />

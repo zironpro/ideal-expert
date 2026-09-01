@@ -137,32 +137,18 @@ export default function SlugPage({ slug }: SlugPageProps) {
 							<div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:gap-6">
 								{service.subServices.map((sub, index) => (
 									<div
-										className="group relative aspect-[4/3] overflow-hidden rounded-2xl sm:aspect-[3/2] lg:aspect-[4/3]"
+										className="group flex flex-col justify-start rounded-2xl border border-gray-100 bg-white p-6 shadow-[0_4px_20px_-10px_rgba(0,0,0,0.05)] transition-all duration-300 hover:shadow-[0_8px_30px_-10px_rgba(0,0,0,0.1)] sm:p-8"
 										key={index}
 									>
-										{/* Background Image */}
-										<Image
-											alt={sub.title}
-											className="object-cover transition-transform duration-700 group-hover:scale-110"
-											fill
-											src={sub.image}
-										/>
-
-										{/* Dark Overlay */}
-										<div className="absolute inset-0 bg-black/60 transition-colors duration-300 group-hover:bg-black/50" />
-
-										{/* Content */}
-										<div className="absolute inset-0 flex flex-col justify-end p-6 sm:p-8">
-											<div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-brand-gold shadow-md">
-												<sub.icon className="h-6 w-6" />
-											</div>
-											<h4 className="mb-2 font-bold text-lg text-white md:text-xl">
-												{sub.title}
-											</h4>
-											<p className="text-sm text-white/80 leading-relaxed md:text-base">
-												{sub.description}
-											</p>
+										<div className="mb-6 flex h-14 w-14 items-center justify-center rounded-xl border border-brand-gold/20 bg-brand-gold/5 text-brand-gold transition-colors group-hover:bg-brand-gold group-hover:text-white">
+											<sub.icon className="h-6 w-6" />
 										</div>
+										<h4 className="mb-3 font-bold text-lg text-brand-navy md:text-xl">
+											{sub.title}
+										</h4>
+										<p className="text-sm text-gray-600 leading-relaxed md:text-base">
+											{sub.description}
+										</p>
 									</div>
 								))}
 							</div>
