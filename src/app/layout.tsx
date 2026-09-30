@@ -3,6 +3,7 @@ import { Outfit, Plus_Jakarta_Sans } from "next/font/google";
 
 import { Footer } from "@/components/layout/footer";
 import { Navbar } from "@/components/layout/navbar";
+import { WhatsappButton } from "@/components/layout/whatsapp-button";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -40,6 +41,7 @@ export default function RootLayout({
 				<Navbar />
 				{children}
 				<Footer />
+				<WhatsappButton />
 			</body>
 		</html>
 	);
